@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>phantom-traffic jam</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="favicon.png" type="image/x-icon"> <!-- Qeulle des Bilder Pixabay: https://pixabay.com/de/vectors/wagen-spielzeugauto-spielzeug-spa%C3%9F-312461/ -->
+</head>
+<body>
+  <h1>The phantom traffic jam problem</h1>
+  <p>Do you also sometimes wonder on the highway why there is a traffic jam and then suddenly out of nowhere it is gone? This is the problem of phantom-traffic jams, this explorable focuses on the explanation and how to solve it.</p>
+  <canvas id="road" width="400" height="400"></canvas>
+  <div id="part1"> 
+    <div class="storybox">
+      <h2>Part 1: One quick brake</h2>
+      <p>Let one car hit the brakes by clicking on the button and see what happens. <br>You can reset the cars and repeat the braking.</p>
+      <p><b>For quick ones:</b> How is the driving direction of the cars and the direction the traffic jam moves connected?  ->  <a href="part1-solution.html">Solution</a>
+</p>
+    </div>
+  </div>
+  <div class="storybox" id="part2">
+    <h2>Part 2: Exploring the traffic jam</h2>
+    <p>On the last slide you saw how one quick brake of a random car can lead into a huge traffic jam, which repeats itself ongoing. </p>
+    <p>Now explore how the number of cars, the maximum speed they are heading for and the safe distance they hold to the next car in front of them is affecting how traffic jams occur and develop. </p>
+    <p>Play with the sliders and see how different settings can be seen. Of course therefore you need to brake cars again. </p>
+    
+  </div>
+  <div id="part3" class="storybox">
+    <h2>Part 3: Experiment and solving</h2>
+    <p>You hopefully saw last slide how more cars, higher maximum speed and less safe distance is making the traffic jam worse and won't fix it. </p>
+    <p><b>Now we want to do 3 little experiments: </b><br>
+      <b>1.</b> Set it to 12 cars and tap brake. See how the traffic jam disappears on its own. <br>
+      <b>2.</b> Set the safe distance to 0.2 with 20 cars. One brake tap creates a heavy slowdown. <br>
+      <b>3. </b>Maximum speed of 130 km/h, safe distance 0.28 and hit brake, lower now the maximum speed to 75 km/h and see the result. 
+    </p>
+  </div>
+  <div id="part4" class="storybox">
+    <h2>Part 4: Fix the traffic jam</h2>
+    <p>Now you have to solve the problem and fix the traffic jam. Try to get 4 seconds, where no car is braking by adjusting the maximum speed.</p>
+    <button id="restartChallengeBtn">restart challenge</button>
+  </div>
+  <div id="carButtons">
+    <button id="brakeBtn">brake random car</button>
+    <button id="resetBtn">reset all cars</button>
+  </div>
+  <div id="controllers">
+      <label>Number of cars: <span id="numCarsValue">18</span></label>
+      <input type="range" id="numCarsSlider" min="10" max="26" step="1" value="18">
+      <label>Max Speed: <span id="maxSpeedValue">95</span> km/h</label>
+      <input type="range" id="maxSpeedSlider" min="60" max="150" step="5" value="95">
+      <label>Safe distance: <span id="safeGapValue">0.28</span></label>
+      <input type="range" id="safeGapSlider" min="0.18" max="0.5" step="0.02" value="0.28">
+  </div>
+  <p id="wintext" class="hidden">Congratulations, you made it and fixed the slowdown. Now see this as an appeal to lower your speed and hold more safe distance next time you find yourself 
+      in a traffic jam on the highway. By doing so you contribute to fixing the jam and make the day better for all following drivers ;-). </p>
+  <div id="navigation">
+    <button id="previousBtn">previous page</button>
+    <button id="nextBtn">next page</button>
+  </div>
+  <div id="impress">
+    <p>built by Jannik for 2026 Explorables challenge by HackClub</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

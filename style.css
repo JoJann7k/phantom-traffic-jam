@@ -1,0 +1,89 @@
+body{
+  font-family: Arial;
+  background-color: aliceblue;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+canvas{
+  background-color: green;
+  border: 2px solid #333333;
+  border-radius: 5px;
+  display: block;
+  margin: 20px auto;
+}
+
+.storybox{
+  background-color: rgb(153, 184, 211);
+  padding: 10px;
+  border-radius: 5px;
+  margin: 20px auto;
+}
+
+button:not(#previousBtn, #nextBtn){
+  padding: 8px 14px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  transition: transform 0.08s ease, filter 0.15s ease;
+}
+
+button:hover{
+  filter: brightness(0.88)
+}
+
+button:active{
+  transform: scale(0.94);
+  filter: brightness(0.8);
+}
+
+#brakeBtn{
+  background-color: rgb(219, 95, 86);
+  color: white;
+}
+
+#resetBtn{
+  background-color: rgb(200, 205, 219);
+  color: #222222
+}
+
+#controllers{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 350px;
+  margin: 15px auto
+}
+
+.hidden{
+  display: none !important; 
+}
+
+#navigation{
+  margin-top: 30px;
+  border-top: 2px solid #333333;
+}
+
+#previousBtn, #nextBtn{
+  margin-top: 20px;
+  background-color: rgb(195, 214, 231);
+  border: none;
+  border-radius: 5px;
+}
+
+#impress{
+  color: #999999;
+  font-size:x-small;
+  margin-top: 20px;
+}
+
+#wintext {
+  background-color: rgb(100, 199, 113);
+  border: 2px solid rgb(88, 174, 100);
+  padding: 10px;
+  border-radius: 5px;
+  margin: 20px auto;
+}
